@@ -5,8 +5,22 @@
     <link>https://oeffentlichevergabe.de/ui/de/search</link>
     <description>Öffentliche Ausschreibungen für Agentur, Marke, Kampagne, Social Media, Website, Event und Employer Branding.</description>
     <language>de-de</language>
-    <lastBuildDate>Mon, 28 Dec 2026 16:48:04 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 01:57:46 +0000</lastBuildDate>
     <ttl>180</ttl>
+    <item>
+      <title>BA 2_Vorlandabtrag Deich</title>
+      <link>https://www.wwa-deg.bayern.de/</link>
+      <description>Vergabestelle: Wasserwirtschaftsamt Deggendorf | BA 2_Vorlandabtrag Deich</description>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0100</pubDate>
+      <guid isPermaLink="false">ocds-mnwr74-e3602cf9-3bc4-4d54-bdd7-7d13174e5286::bf7bf354-25a5-45e4-87f2-feba0a19b99e</guid>
+    </item>
+    <item>
+      <title>BA 2_Brücke Neumarkter Straße</title>
+      <link>https://www.wwa-deg.bayern.de/</link>
+      <description>Vergabestelle: Wasserwirtschaftsamt Deggendorf | BA 2_Brücke Neumarkter Straße</description>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0100</pubDate>
+      <guid isPermaLink="false">ocds-mnwr74-80eba619-9d1c-4d32-a076-bcb1da20dae4::8a2ce8bd-6e2b-4ae1-b32f-34b71f71bf5d</guid>
+    </item>
     <item>
       <title>Zweite Eissporthalle Kassel · Ausführungsplanung ab LPH 5 und Bau</title>
       <link>https://www.probonio-arena.de/</link>
@@ -694,20 +708,6 @@ Magistrat / Sportamt | Planungsleistungen - Sportplatz Gräselberg Wiesbaden - U
       <description>Vergabestelle: Stadt Weißenfels, Rechtsamt, Vergabestelle | - Modernisierung der bestehenden Lichtsteuerungsanlage - Daten- und Netzwerktechnik - Strukturierte Datenverkabelung und WLAN-Infrastruktur - Elektroinstallationen, inkl. aller erforderlichen Brandschutzmaterialien und Nebenleistungen - Programmierung, Inbetriebnahme, Funktionsprüfung und Einweisung</description>
       <pubDate>Thu, 17 Dec 2026 12:52:04 +0000</pubDate>
       <guid isPermaLink="false">ocds-mnwr74-e3d93beb-ca95-4e49-b073-b3607bb6f416::69775275-b08c-48bc-87a9-1b38a169cb74</guid>
-    </item>
-    <item>
-      <title>REZ Bayern_45ind_AA Traunstein</title>
-      <link>http://www.arbeitsagentur.de</link>
-      <description>Vergabestelle: Bundesagentur für Arbeit Regionales Einkaufszentrum Bayern (mit Zuständigkeit für Bayern und Sachsen) | § 45 Abs. 1 S. 1 SGB III - individuelle Maßnahme "Eventcoaching" Konzeption und Durchführung einer individuellen Maßnahme "Eventcoaching" nach § 45 Absatz 1 Satz 1 des Sozialgesetzbuches Drittes Buch (SGB III) für ca. 100 Teilnehmendenplätze im Bezirk der AA Traunstein</description>
-      <pubDate>Thu, 17 Dec 2026 10:52:05 +0000</pubDate>
-      <guid isPermaLink="false">ocds-mnwr74-938cc3a1-bc11-487e-8923-23c23f2b4e91::65550486-7e7b-4d40-82d9-8421d05e3ca8</guid>
-    </item>
-    <item>
-      <title>Gemeinde Flieden, Sanierung TV-Halle, Planungsleistungen LPH 1-4</title>
-      <link>https://www.landkreis-fulda.de</link>
-      <description>Vergabestelle: Interkommunale Vergabestelle des Landkreises Fulda im Auftrag der Gemeinde Flieden | Gemeinde Flieden, Sanierung TV-Halle, Planungsleistungen LPH 1-4</description>
-      <pubDate>Thu, 17 Dec 2026 03:14:05 +0000</pubDate>
-      <guid isPermaLink="false">ocds-mnwr74-c12366f3-b6fb-4791-8342-1f2591c7bcf9::416cfa50-7c3b-4a59-9a87-d46869b69456</guid>
     </item>
   </channel>
 </rss>
